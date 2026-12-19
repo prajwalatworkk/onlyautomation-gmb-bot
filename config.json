@@ -1,30 +1,24 @@
 {
   "active": true,
   "days": [
+    "Mon",
     "Wed",
-    "Thu",
-    "Fri",
     "Sat"
   ],
-  "time": "18:00",
-  "postsPerWeek": 4,
+  "time": "17:00",
+  "postsPerWeek": 3,
   "topics": [
-    "Ergonomic Seating",
-    "Office Space Setup",
-    "Bulk & Corporate Orders",
-    "Lounge & Reception Furniture",
-    "Seasonal Offers",
-    "Executive Chairs",
-    "Computer & Work Chairs",
-    "Restaurant & Café Seating",
-    "Training Room Chairs",
-    "Bulk & Corporate Orders"
+    "Products & Services",
+    "Customer Stories",
+    "Tips & Advice",
+    "Why Choose Us",
+    "Offers & Updates"
   ],
   "autoPost": true,
   "whatsappApproval": false,
   "includeImage": true,
   "learnMore": true,
-  "websiteUrl": "https://www.xcellentchairs.in/",
+  "websiteUrl": "https://www.idealtechelevators.com/",
   "businesses": [
     {
       "id": "dh360",
@@ -239,8 +233,86 @@
         "includeImage": true,
         "learnMore": true
       }
+    },
+    {
+      "id": "biz_1797665991300",
+      "name": "IDEAL TECH ELEVATORS | LIFT Repair Services & LIFT Maintenance",
+      "websiteUrl": "https://www.idealtechelevators.com/",
+      "category": "Elevators and lifts",
+      "topics": [
+        {
+          "em": "🛠️",
+          "text": "Products & Services",
+          "on": true
+        },
+        {
+          "em": "⭐",
+          "text": "Customer Stories",
+          "on": true
+        },
+        {
+          "em": "💡",
+          "text": "Tips & Advice",
+          "on": true
+        },
+        {
+          "em": "🏆",
+          "text": "Why Choose Us",
+          "on": true
+        },
+        {
+          "em": "📸",
+          "text": "Behind the Scenes",
+          "on": false
+        },
+        {
+          "em": "🎉",
+          "text": "Offers & Updates",
+          "on": true
+        }
+      ],
+      "keywords": [
+        "lift installation in Bangalore",
+        "home lifts in Bangalore",
+        "lift AMC in Bangalore",
+        "lift repair in Bangalore",
+        "lift maintenance in Bangalore",
+        "elevator company in Bangalore",
+        "passenger lift Bangalore",
+        "glass lift Bangalore",
+        "hospital lift Bangalore",
+        "goods lift Bangalore",
+        "lift modernisation Bangalore",
+        "24x7 lift service Bangalore",
+        "lift service in Nagarbhavi",
+        "lift service in Vijayanagar",
+        "lift service in RR Nagar",
+        "Elevator Repair Company in Bangalore",
+        "Elevator repair company Near me"
+      ],
+      "plan": "standard",
+      "schedule": {
+        "active": true,
+        "days": [
+          "Mon",
+          "Wed",
+          "Sat"
+        ],
+        "time": "17:00",
+        "postsPerWeek": 3,
+        "autoPost": true,
+        "includeImage": true,
+        "learnMore": true
+      },
+      "notes": "New lift installation, lift AMC & maintenance, 24x7 lift repair & breakdown service, lift modernisation & upgrades, lift inspection & advice. Home lifts, passenger lifts, glass & capsule lifts, hospital & stretcher lifts, goods lifts. Serving homes, apartments, hospitals and commercial buildings across Bengaluru.",
+      "brand": {
+        "primary": "#03AEFB",
+        "secondary": "#FC0201"
+      },
+      "logoPath": "logos/biz_1797665991300.png",
+      "logoVersion": 1797666197993
     }
   ],
-  "activeBusiness": "biz_1790768944429",
-  "updatedAt": "2026-11-13T08:53:46.452Z"
+  "activeBusiness": "biz_1797665991300",
+  "updatedAt": "2026-12-19T09:28:44.205Z"
 }
