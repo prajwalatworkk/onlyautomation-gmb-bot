@@ -5,20 +5,21 @@
     "Wed",
     "Sat"
   ],
-  "time": "17:00",
+  "time": "17:40",
   "postsPerWeek": 3,
   "topics": [
-    "Products & Services",
-    "Customer Stories",
-    "Tips & Advice",
-    "Why Choose Us",
-    "Offers & Updates"
+    "Google Ads Tips",
+    "Lead Generation",
+    "Website Design",
+    "Local SEO",
+    "Social Media",
+    "Festive Offers"
   ],
   "autoPost": true,
   "whatsappApproval": false,
   "includeImage": true,
   "learnMore": true,
-  "websiteUrl": "https://www.idealtechelevators.com/",
+  "websiteUrl": "https://www.justassign.com/",
   "businesses": [
     {
       "id": "dh360",
@@ -123,13 +124,12 @@
       "schedule": {
         "active": true,
         "days": [
+          "Mon",
           "Wed",
-          "Thu",
-          "Fri",
           "Sat"
         ],
         "time": "17:40",
-        "postsPerWeek": 4,
+        "postsPerWeek": 3,
         "autoPost": true,
         "includeImage": true,
         "learnMore": true
@@ -313,6 +313,6 @@
       "logoVersion": 1797666197993
     }
   ],
-  "activeBusiness": "biz_1797665991300",
-  "updatedAt": "2026-12-19T09:28:55.640Z"
+  "activeBusiness": "biz_1790751484535",
+  "updatedAt": "2026-12-19T12:25:53.462Z"
 }
